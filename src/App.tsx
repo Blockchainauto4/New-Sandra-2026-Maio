@@ -23,7 +23,6 @@ const CreatePost = React.lazy(() => import('./components/CreatePost'));
 const BlogSection = React.lazy(() => import('./components/BlogSection'));
 const Notification = React.lazy(() => import('./components/Notification'));
 const CookieConsentBanner = React.lazy(() => import('./components/CookieConsentBanner'));
-const SchedulingAssistant = React.lazy(() => import('./components/SchedulingAssistant'));
 
 // Lazy load Pages
 const AdminDashboard = React.lazy(() => import('./components/AdminDashboard'));
@@ -237,7 +236,6 @@ const App: React.FC = () => {
 
       {!isFullPageLayout && (
           <Suspense fallback={null}>
-            <SchedulingAssistant appointments={appointments} onAddAppointment={handleAddAppointment} />
             <WhatsAppButton />
             <Notification message={notification} onClose={handleCloseNotification} />
             {showCookieBanner && <CookieConsentBanner onAccept={handleAcceptCookies} />}
