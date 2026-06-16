@@ -172,8 +172,8 @@ const App: React.FC = () => {
     }
     // Default Home SEO - Updated for CTR Optimization
     return { 
-        title: "Podóloga Sandra Barreto em Campo Belo • Atendimento Domiciliar e no Consultório", 
-        desc: "Especialista em podologia clínica na Zona Sul de SP. Atendimento para unha encravada, micoses e pé diabético no Campo Belo, Moema e Brooklin. Agende agora!" 
+        title: "Podóloga Perto de Mim (Zona Sul SP) | Sandra Barreto | Nota 5.0", 
+        desc: "Com mais de 15 anos de experiência clínica, sou especialista graduada em Podologia, oferecendo tratamentos avançados para Pés Diabéticos e Unha Encravada. Agende já!" 
     };
   };
 
