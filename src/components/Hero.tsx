@@ -48,9 +48,7 @@ const Hero: React.FC<HeroProps> = ({ title, subtitle }) => {
                 </div>
                 <div className="flex flex-col items-center">
                     <a
-                        href="https://wa.me/5511952851860?text=Ola%20vim%20atraves%20do%20site%20e%20gostaria%20De%20agendar"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        href="#agendamento"
                         className="group relative inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white transition-all duration-200 bg-brand-secondary font-sans rounded-full focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-primary hover:bg-brand-dark shadow-xl transform hover:-translate-y-1 hover:scale-105"
                     >
                         Agendar Online Agora

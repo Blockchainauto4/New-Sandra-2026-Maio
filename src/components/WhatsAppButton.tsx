@@ -3,7 +3,7 @@ import React from 'react';
 
 const WhatsAppButton: React.FC = () => {
     const phoneNumber = "5511952851860"; // Updated to new number
-    const message = "Ola vim atraves do site e gostaria De agendar";
+    const message = "Olá! Gostaria de agendar uma consulta de podologia.";
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
     return (
