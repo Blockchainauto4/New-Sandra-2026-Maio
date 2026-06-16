@@ -92,4 +92,85 @@ export const LOCATION_CONFIGS: Record<string, LocationConfig> = {
         seoTitle: "Tratamento de Micose de Unha em Campo Belo • Sandra Barreto • Laserterapia",
         seoDesc: "Acabe de vez com a micose de unha! Tratamentos modernos de alta eficácia com laserterapia na clínica da Dra. Sandra Barreto no Campo Belo. Agende sua consulta."
     },
+    // National Guides (SEO Expansion)
+    'parana': {
+        heroTitle: <>Podologia Clínica no <span className="text-brand-secondary">Paraná</span></>,
+        heroSubtitle: <p>Descubra as melhores práticas de tratamento podológico e acesse nossa rede de referências no <strong>Paraná (PR)</strong> e Região Sul. Central de informações Dra. Sandra Barreto.</p>,
+        seoTitle: "Podologia no Paraná • Clínica e Especialistas de Referência",
+        seoDesc: "Guia de excelência em podologia no Paraná. Informações sobre tratamento de unha encravada, micose e saúde dos pés para pacientes no PR."
+    },
+    'rio-de-janeiro': {
+        heroTitle: <>Podologia de Referência no <span className="text-brand-secondary">Rio de Janeiro</span></>,
+        heroSubtitle: <p>Informações e orientações fundamentais para a saúde dos pés no <strong>Rio de Janeiro (RJ)</strong>. Conheça protocolos avançados de biossegurança e terapia clínica.</p>,
+        seoTitle: "Podologia no Rio de Janeiro • Tratamentos e Especialistas em RJ",
+        seoDesc: "Busca um especialista em podologia no Rio de Janeiro? Conheça as melhores práticas clínicas e tratamentos de unha encravada no guia nacional."
+    },
+    'rio-grande-do-sul': {
+        heroTitle: <>Cuidados Podológicos no <span className="text-brand-secondary">Rio Grande do Sul</span></>,
+        heroSubtitle: <p>Guias de tratamento para o clima Sulista. Prevenção de frieiras, micoses e ressecamentos no <strong>Rio Grande do Sul (RS)</strong>.</p>,
+        seoTitle: "Podologia no Rio Grande do Sul • Saúde para seus Pés no RS",
+        seoDesc: "Orientações completas de podologia para moradores do Rio Grande do Sul. Cuide dos seus pés com as melhores práticas da região Sul do Brasil."
+    },
+    'goias': {
+        heroTitle: <>Excelência em Podologia em <span className="text-brand-secondary">Goiás</span></>,
+        heroSubtitle: <p>Acesse orientações avançadas para cuidados com pés diabéticos e podologia esportiva no estado de <strong>Goiás (GO)</strong>.</p>,
+        seoTitle: "Podologia em Goiás • Especialistas e Clínicas Referência em GO",
+        seoDesc: "Encontre informações de qualidade em podologia clínica. Tratamentos em Goiás para unha encravada, micoses e estética."
+    },
+    'distrito-federal': {
+        heroTitle: <>Podologia Especializada no <span className="text-brand-secondary">Distrito Federal</span></>,
+        heroSubtitle: <p>O maior portal de orientações podológicas, trazendo os melhores protocolos para pacientes no <strong>Distrito Federal (DF)</strong> e região Centro-Oeste.</p>,
+        seoTitle: "Podologia no Distrito Federal • Saúde dos Pés em Brasília DF",
+        seoDesc: "Informações valiosas sobre cuidados e tratamentos podológicos em Brasília e todo o Distrito Federal. Recupere a saúde dos seus pés."
+    },
+    // More localized services
+    'manicure-campo-belo': {
+        heroTitle: <>Manicure Premium no <span className="text-brand-secondary">Campo Belo</span></>,
+        heroSubtitle: <p>Cuidado especializado com <strong>esmaltes importados e biossegurança</strong> em materiais descartáveis. Unhas mais fortes e belas para moradoras da região.</p>,
+        seoTitle: "Manicure no Campo Belo • Esmaltação e Cuidado Premium",
+        seoDesc: "Manicure especializada no Campo Belo. Agende sua sessão de esmaltação e cuticulagem com segurança e conforto na clínica da Dra. Sandra Barreto."
+    },
+    'spa-dos-pes-zona-sul': {
+        heroTitle: <>Spa dos Pés na <span className="text-brand-secondary">Zona Sul de SP</span></>,
+        heroSubtitle: <p>Hidratação profunda, massagem e relaxamento absoluto. O verdadeiro <strong>Spa dos Pés</strong> para revigorar após um longo dia de trabalho.</p>,
+        seoTitle: "Spa dos Pés na Zona Sul • Sandra Barreto • Hidratação e Relaxamento",
+        seoDesc: "Aproveite um momento de relaxamento exclusivo com nosso Spa dos Pés no Campo Belo, Zona Sul de SP. Hidratação, esfoliação e massagem."
+    },
+    // Problem-focused SEO Landing Pages
+    'calo-infeccionado-alivio': {
+        heroTitle: <>Tratamento para <span className="text-brand-secondary">Calo Infeccionado</span></>,
+        heroSubtitle: <p>Sente dor intensa ao pisar? O <strong>calo inflamado ou infeccionado</strong> requer cuidado especializado urgente. Oferecemos alívio seguro com biossegurança no Campo Belo, SP.</p>,
+        seoTitle: "Tratamento para Calo Infeccionado e Inflamado • Podologia SP",
+        seoDesc: "Dor no calo? Tratamento podológico especializado para calos infeccionados e inflamados. Alívio rápido e seguro na Zona Sul de São Paulo."
+    },
+    'frieira-e-pe-de-atleta': {
+        heroTitle: <>Tratamento Definitivo para <span className="text-brand-secondary">Frieira e Pé de Atleta</span></>,
+        heroSubtitle: <p>Coceira, descamação e mau cheiro? A <strong>frieira (Tinea pedis)</strong> é uma infecção fúngica que precisa ser tratada corretamente. Agende sua avaliação.</p>,
+        seoTitle: "Como Curar Frieira e Pé de Atleta • Tratamento Especializado",
+        seoDesc: "Especialista em tratamento para frieiras crônicas, pé de atleta e infecções fúngicas. Recupere a saúde da sua pele com protocolos avançados."
+    },
+    'rachadura-nos-pes': {
+        heroTitle: <>Cura para <span className="text-brand-secondary">Rachadura nos Pés</span></>,
+        heroSubtitle: <p>Calcanhares ressecados, rachados e sangrando dolorosamente? O tratamento podológico de <strong>fissuras calcâneas</strong> devolve a hidratação e a elasticidade da sua pele.</p>,
+        seoTitle: "Tratamento para Pés Rachados e Ressecados • Podóloga",
+        seoDesc: "Acabe com a dor das rachaduras nos pés. Tratamento de hidratação profunda e remoção de calosidades no calcanhar com especialista."
+    },
+    'unhas-grossas-esclerose': {
+        heroTitle: <>Tratamento de <span className="text-brand-secondary">Unhas Grossas (Onicogrifose)</span></>,
+        heroSubtitle: <p>Unhas muito espessas, difíceis de cortar e com aspecto envelhecido? A <strong>onicogrifose</strong> pode ser tratada com desbaste técnico indolor na podologia.</p>,
+        seoTitle: "Tratamento para Unhas Grossas e Deformadas • Podologia Clínica",
+        seoDesc: "Desbaste técnico para unhas afetadas por onicogrifose. Volte a usar calçados com conforto. Avaliação especialista em SP."
+    },
+    'dor-no-calcanhar-fascite': {
+        heroTitle: <>Alívio para <span className="text-brand-secondary">Dor no Calcanhar</span></>,
+        heroSubtitle: <p>Sofrendo com as primeiras pisadas do dia? A dor no calcanhar (como <strong>fascite plantar e esporão</strong>) pode ser aliviada com palmilhas adequadas e orientações podológicas.</p>,
+        seoTitle: "Dor no Calcanhar e Sola do Pé • Alívio e Orientação Podológica",
+        seoDesc: "Sente dor no calcanhar ou na sola do pé? Conheça os tratamentos e cuidados recomendados pela podologia para fascite e esporão calcâneo."
+    },
+    'joanete-inflamado': {
+        heroTitle: <>Cuidados para <span className="text-brand-secondary">Joanete Inflamado</span></>,
+        heroSubtitle: <p>O atrito do calçado está causando dor e vermelhidão? Desenvolvemos estratégias de proteção (órteses de silicone) para aliviar a pressão no <strong>joanete (hálux valgo)</strong>.</p>,
+        seoTitle: "Alívio para Joanete Inflamado e Dolorido • Podóloga",
+        seoDesc: "Tratamento protetor e alívio de pressão para joanetes inflamados. Evite o atrito e caminhe sem dores. Marque sua avaliação."
+    }
 };

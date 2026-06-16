@@ -23,21 +23,30 @@ const Footer: React.FC = () => {
 
                     {/* Service Areas (SP) */}
                     <div>
-                        <h5 className="text-lg font-bold text-white mb-3">Serviços em SP</h5>
+                        <h5 className="text-lg font-bold text-white mb-3">Problemas & Tratamentos</h5>
                         <ul className="text-sm text-gray-400 space-y-1">
-                             <li><a href="#podologa-perto-de-mim" className="hover:text-white transition-colors font-semibold text-brand-primary">Podóloga Perto de Mim</a></li>
-                            <li><a href="#unha-de-gel-moema" className="hover:text-white transition-colors">Unhas de Gel em Moema</a></li>
-                            <li><a href="#reflexologia-brooklin" className="hover:text-white transition-colors">Reflexologia no Brooklin</a></li>
                             <li><a href="#unha-encravada-perto-de-mim" className="hover:text-white transition-colors">Unha Encravada Perto de Mim</a></li>
-                            <li><a href="#micose-unha-perto-de-mim" className="hover:text-white transition-colors">Micose de Unha Perto de Mim</a></li>
+                            <li><a href="#micose-unha-perto-de-mim" className="hover:text-white transition-colors">Micose de Unha</a></li>
+                            <li><a href="#calo-infeccionado-alivio" className="hover:text-white transition-colors">Calo Infeccionado</a></li>
+                            <li><a href="#frieira-e-pe-de-atleta" className="hover:text-white transition-colors">Frieira e Pé de Atleta</a></li>
+                            <li><a href="#rachadura-nos-pes" className="hover:text-white transition-colors">Rachadura nos Pés</a></li>
+                            <li><a href="#unhas-grossas-esclerose" className="hover:text-white transition-colors">Unhas Grossas (Onicogrifose)</a></li>
+                            <li><a href="#dor-no-calcanhar-fascite" className="hover:text-white transition-colors">Dor no Calcanhar (Fascite)</a></li>
+                            <li><a href="#joanete-inflamado" className="hover:text-white transition-colors">Joanete Inflamado</a></li>
                         </ul>
                     </div>
 
                     {/* National Guides */}
                     <div>
-                        <h5 className="text-lg font-bold text-white mb-3">Guias por Estado</h5>
+                        <h5 className="text-lg font-bold text-white mb-3">Buscas Locais & Regiões</h5>
                         <ul className="text-sm text-gray-400 space-y-1">
-                            <li><a href="#parana" className="hover:text-white transition-colors">Podologia no Paraná</a></li>
+                            <li><a href="#podologa-perto-de-mim" className="hover:text-white transition-colors font-semibold text-brand-primary">Podóloga Perto de Mim</a></li>
+                            <li><a href="#podologia-perto-de-mim-aberto-agora" className="hover:text-white transition-colors">Podólogo Aberto Agora</a></li>
+                            <li><a href="#unha-de-gel-moema" className="hover:text-white transition-colors">Unhas de Gel em Moema</a></li>
+                            <li><a href="#reflexologia-brooklin" className="hover:text-white transition-colors">Reflexologia no Brooklin</a></li>
+                            <li><a href="#manicure-campo-belo" className="hover:text-white transition-colors">Manicure no Campo Belo</a></li>
+                            <li><a href="#spa-dos-pes-zona-sul" className="hover:text-white transition-colors">Spa dos Pés na Zona Sul</a></li>
+                            <li className="pt-2"><a href="#parana" className="hover:text-white transition-colors">Podologia no Paraná</a></li>
                             <li><a href="#rio-de-janeiro" className="hover:text-white transition-colors">Podologia no Rio de Janeiro</a></li>
                             <li><a href="#rio-grande-do-sul" className="hover:text-white transition-colors">Podologia no RS</a></li>
                             <li><a href="#goias" className="hover:text-white transition-colors">Podologia em Goiás</a></li>
